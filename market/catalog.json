@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "FoxPlay 开源免签插件市场",
   "description": "FoxPlay 全量开源扩展插件仓库（纯明文 .zip 免签名直装，支持市场订阅、直链下载与本地直接安装）。",
-  "updatedAt": "2026-12-26T15:53:35Z",
+  "updatedAt": "2026-12-26T16:18:43Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -14,6 +14,223 @@
     }
   ],
   "entries": [
+    {
+      "id": "ui",
+      "name": "FoxPlay 界面",
+      "kind": "plugin",
+      "category": "界面",
+      "description": "浏览首页、搜索、详情、播放编排与设置界面。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ui-arm64-v8a-v1.0.0.zip",
+          "size": 5442459,
+          "sha256": "3ec273e1d62d7e8319a3c59a9f05e211e41805d32b68b39eb7616b16f069d75c",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ui-armeabi-v7a-v1.0.0.zip",
+          "size": 5442138,
+          "sha256": "e227a99b2b79f2519947095297937f60afa84ee6579728921cb56f5ff4de9bbd",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "media3",
+      "name": "Exo / Media3 播放引擎",
+      "kind": "plugin",
+      "category": "播放引擎",
+      "description": "AndroidX Media3 + FFmpeg 软硬解播放引擎（短视频、短剧与通用流媒体推荐安装）。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/media3-arm64-v8a-v1.0.0.zip",
+          "size": 14067764,
+          "sha256": "611c9bcc97c99eab0a5b6ecb7e749c780d94758b35fb419d729d5431bdaf08e9",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/media3-armeabi-v7a-v1.0.0.zip",
+          "size": 13426479,
+          "sha256": "e5c6110e8c9f687bf8181732149f5d2d8bdc4fd9ef48fc9b178f78496230a922",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "ijk",
+      "name": "IJK 播放引擎",
+      "kind": "plugin",
+      "category": "播放引擎",
+      "description": "基于 FFmpeg 的传统直播与点播兼容播放引擎。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ijk-arm64-v8a-v1.0.0.zip",
+          "size": 6225072,
+          "sha256": "fb3daae71197f97a7645208f785d75ccf62cb860d5598bc82d6c1f5b18715424",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ijk-armeabi-v7a-v1.0.0.zip",
+          "size": 5808132,
+          "sha256": "86579a8d19811629316269daa6181e7e1b30e9f8ab06d1cf45244612ff69d1d7",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java 运行时",
+      "kind": "plugin",
+      "category": "运行环境",
+      "description": "运行 TVBox JAR 爬虫与 Java 接口脚本。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/java-arm64-v8a-v1.0.0.zip",
+          "size": 13904,
+          "sha256": "583addd3180256594a1caf2a3de4a70fac9452df3d4a3a4261cc16210765d2d1",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/java-armeabi-v7a-v1.0.0.zip",
+          "size": 13905,
+          "sha256": "47a905a2b3372f92c3002ee9d6107d8c8ae8bb343a5c298560a0ecabf5eafb9b",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "quickjs",
+      "name": "QuickJS 运行时",
+      "kind": "plugin",
+      "category": "运行环境",
+      "description": "运行轻量级 JavaScript 站源爬虫脚本。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/quickjs-arm64-v8a-v1.0.0.zip",
+          "size": 924334,
+          "sha256": "26266544ef94ca73dd3977a3aac2412f13dba61b4c946ee0933c3e43dfa9cdaa",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/quickjs-armeabi-v7a-v1.0.0.zip",
+          "size": 875289,
+          "sha256": "1e077205d2c6383d9efddd51140c7a502e99079a50f9d655a28583ac5569f281",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python 运行时",
+      "kind": "plugin",
+      "category": "运行环境",
+      "description": "运行 Chaquopy Python 3.10 爬虫脚本。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/python-arm64-v8a-v1.0.0.zip",
+          "size": 12929726,
+          "sha256": "09d43914316063f5d04f525977f5363d73bff56866381715157f41b2939205a4",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/python-armeabi-v7a-v1.0.0.zip",
+          "size": 12276226,
+          "sha256": "b46bac9e9768e1bbf3a401e815ca4f82a532305b2e3d011ab4f2af176a48c889",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "node",
+      "name": "Node.js 运行时",
+      "kind": "plugin",
+      "category": "运行环境",
+      "description": "运行 Node.js 接口服务与本地 Node 项目。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/node-arm64-v8a-v1.0.0.zip",
+          "size": 36903655,
+          "sha256": "b3d4c3f17335210a6a4aa2f115827359a7b0bfe52ed5e8882b02913010c07251",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/node-armeabi-v7a-v1.0.0.zip",
+          "size": 35933153,
+          "sha256": "329f3de329005064497b425918d9ad19a98c5567521e795b2942edd3a069c3c6",
+          "publishedAt": "2026-12-26T16:18:43Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
     {
       "id": "demo",
       "name": "计算器 Demo",
