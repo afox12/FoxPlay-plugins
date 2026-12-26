@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "FoxPlay 开源免签插件市场",
   "description": "FoxPlay 全量开源扩展插件仓库（纯明文 .zip 免签名直装，支持市场订阅、直链下载与本地直接安装）。",
-  "updatedAt": "2026-12-26T16:18:43Z",
+  "updatedAt": "2026-12-26T16:46:43Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -24,10 +24,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ui-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/ui/ui-arm64-v8a-v1.0.0.zip",
           "size": 5442459,
           "sha256": "3ec273e1d62d7e8319a3c59a9f05e211e41805d32b68b39eb7616b16f069d75c",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -35,10 +35,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ui-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/ui/ui-armeabi-v7a-v1.0.0.zip",
           "size": 5442138,
           "sha256": "e227a99b2b79f2519947095297937f60afa84ee6579728921cb56f5ff4de9bbd",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -55,10 +55,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/media3-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/media3/media3-arm64-v8a-v1.0.0.zip",
           "size": 14067764,
           "sha256": "611c9bcc97c99eab0a5b6ecb7e749c780d94758b35fb419d729d5431bdaf08e9",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -66,10 +66,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/media3-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/media3/media3-armeabi-v7a-v1.0.0.zip",
           "size": 13426479,
           "sha256": "e5c6110e8c9f687bf8181732149f5d2d8bdc4fd9ef48fc9b178f78496230a922",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -86,10 +86,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ijk-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/ijk/ijk-arm64-v8a-v1.0.0.zip",
           "size": 6225072,
           "sha256": "fb3daae71197f97a7645208f785d75ccf62cb860d5598bc82d6c1f5b18715424",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -97,10 +97,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ijk-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/ijk/ijk-armeabi-v7a-v1.0.0.zip",
           "size": 5808132,
           "sha256": "86579a8d19811629316269daa6181e7e1b30e9f8ab06d1cf45244612ff69d1d7",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -117,10 +117,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/java-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/java/java-arm64-v8a-v1.0.0.zip",
           "size": 13904,
           "sha256": "583addd3180256594a1caf2a3de4a70fac9452df3d4a3a4261cc16210765d2d1",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -128,10 +128,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/java-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/java/java-armeabi-v7a-v1.0.0.zip",
           "size": 13905,
           "sha256": "47a905a2b3372f92c3002ee9d6107d8c8ae8bb343a5c298560a0ecabf5eafb9b",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -148,10 +148,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/quickjs-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/quickjs/quickjs-arm64-v8a-v1.0.0.zip",
           "size": 924334,
           "sha256": "26266544ef94ca73dd3977a3aac2412f13dba61b4c946ee0933c3e43dfa9cdaa",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -159,10 +159,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/quickjs-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/quickjs/quickjs-armeabi-v7a-v1.0.0.zip",
           "size": 875289,
           "sha256": "1e077205d2c6383d9efddd51140c7a502e99079a50f9d655a28583ac5569f281",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -179,10 +179,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/python-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/python/python-arm64-v8a-v1.0.0.zip",
           "size": 12929726,
           "sha256": "09d43914316063f5d04f525977f5363d73bff56866381715157f41b2939205a4",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -190,10 +190,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/python-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/python/python-armeabi-v7a-v1.0.0.zip",
           "size": 12276226,
           "sha256": "b46bac9e9768e1bbf3a401e815ca4f82a532305b2e3d011ab4f2af176a48c889",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -213,7 +213,7 @@
           "url": "./packages/node/node-arm64-v8a-v1.0.0.zip",
           "size": 36903655,
           "sha256": "b3d4c3f17335210a6a4aa2f115827359a7b0bfe52ed5e8882b02913010c07251",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -224,7 +224,7 @@
           "url": "./packages/node/node-armeabi-v7a-v1.0.0.zip",
           "size": 35933153,
           "sha256": "329f3de329005064497b425918d9ad19a98c5567521e795b2942edd3a069c3c6",
-          "publishedAt": "2026-12-26T16:18:43Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -241,10 +241,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/demo-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/demo/demo-arm64-v8a-v1.0.0.zip",
           "size": 55485,
           "sha256": "9a8a916cf29c5c7521f5f4c5fe05328831afed655a804b12c5fe750f6eef43ed",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -252,10 +252,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/demo-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/demo/demo-armeabi-v7a-v1.0.0.zip",
           "size": 55486,
           "sha256": "f2df12dfb7c4fe4ebf641be28bad3f168b360c2778a597175e657cdf005d1fad",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -272,10 +272,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/douyin-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/douyin/douyin-arm64-v8a-v1.0.0.zip",
           "size": 257223,
           "sha256": "0a64c09b9e99af68ac5c7cb85f94ba5ae3714ed4840f2e5c3cb46c9b1107e4d8",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -283,10 +283,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/douyin-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/douyin/douyin-armeabi-v7a-v1.0.0.zip",
           "size": 257224,
           "sha256": "2b0d7cfadaca98d28b2ed2283665d0e0aee9bbcb9b7641b481d47e8c43941367",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -303,10 +303,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/emby-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/emby/emby-arm64-v8a-v1.0.0.zip",
           "size": 243665,
           "sha256": "13f90f49197a6e948377536d7c7716ce22f223e9e83979f2c5b4bc9b52bfe9f3",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -314,10 +314,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/emby-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/emby/emby-armeabi-v7a-v1.0.0.zip",
           "size": 243666,
           "sha256": "1f9cf5e45a9271023125bfddd96d99b4fc49b1d8950c663bd64456a8796043dc",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -334,10 +334,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/livecast-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/livecast/livecast-arm64-v8a-v1.0.0.zip",
           "size": 259438,
           "sha256": "b877c3a009a277b783a46d490a0dc85f7a02fc7006d25182d52d8a5ea884c981",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -345,10 +345,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/livecast-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/livecast/livecast-armeabi-v7a-v1.0.0.zip",
           "size": 259439,
           "sha256": "9c36126897fbc463e822f1f51bb88695acb2c4cf5f57068e0257e1a7483d73b0",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -365,10 +365,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/manga-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/manga/manga-arm64-v8a-v1.0.0.zip",
           "size": 318909,
           "sha256": "d77fa2dd087f3f89f456498a1eaf57a9e4977b65011cdc5f0456337ec3563da4",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -376,10 +376,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/manga-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/manga/manga-armeabi-v7a-v1.0.0.zip",
           "size": 318909,
           "sha256": "124c4743b80b37ee505acf8d1cdf65ecb5ba9c32f39dfe8962a693e65a5b3bbb",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -396,10 +396,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/mpv-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/mpv/mpv-arm64-v8a-v1.0.0.zip",
           "size": 12531985,
           "sha256": "8b05920e7c1aa6c877d3e21eb2b4b1f812fc317c7af68456d87fbcaa6d716708",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -407,10 +407,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/mpv-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/mpv/mpv-armeabi-v7a-v1.0.0.zip",
           "size": 12054007,
           "sha256": "b1dbdd27ea5ee35044429d5f1e35d15a875aca61e55cd004cb108aec0b2cf22d",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -427,10 +427,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/music-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/music/music-arm64-v8a-v1.0.0.zip",
           "size": 300406,
           "sha256": "c727f7ef21c4bcf96600ecb38777505eb74fd7284a2162e42ba60b72a5a4f657",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -438,10 +438,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/music-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/music/music-armeabi-v7a-v1.0.0.zip",
           "size": 300407,
           "sha256": "34e6f954f307e26859c117fbaf99ac616917e61d7099f4c248a11443ddf8611b",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -458,10 +458,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/nodeprojects-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/nodeprojects/nodeprojects-arm64-v8a-v1.0.0.zip",
           "size": 189714,
           "sha256": "8cdd1d298f904d657aafec7daeb6842d882f0970f26809d5766c38e54d5e5109",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -469,10 +469,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/nodeprojects-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/nodeprojects/nodeprojects-armeabi-v7a-v1.0.0.zip",
           "size": 189715,
           "sha256": "3e65c832f2078539b5bc17ab62ad432ff376fe044be99a7f2206977cc53a47ef",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -489,10 +489,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/novel-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/novel/novel-arm64-v8a-v1.0.0.zip",
           "size": 426795,
           "sha256": "d289028e4177f3d96a20dcc8bb83f80f982b972b4b3c48c8c04decc1612a4a24",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -500,10 +500,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/novel-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/novel/novel-armeabi-v7a-v1.0.0.zip",
           "size": 426796,
           "sha256": "f7af19f61b43482acd04c34140d8b1c679801fe4551ff055b3b68f36b303af8e",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -520,10 +520,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ssh-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/ssh/ssh-arm64-v8a-v1.0.0.zip",
           "size": 526203,
           "sha256": "e1453dfe2fcbf9a5baf90bf1ed52b211944a3896b0b4aa1edd14486140feed52",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -531,10 +531,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ssh-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/ssh/ssh-armeabi-v7a-v1.0.0.zip",
           "size": 526204,
           "sha256": "a8248ad88c9abad53cf27c2ef075623328201774337929e0b897f22b830f710f",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -551,10 +551,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/webpages-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/webpages/webpages-arm64-v8a-v1.0.0.zip",
           "size": 99693,
           "sha256": "b7ebc47bce25713621d38c6a082b7a320d613778edb831e89be542cc1cfef04e",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -562,10 +562,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/webpages-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/webpages/webpages-armeabi-v7a-v1.0.0.zip",
           "size": 99694,
           "sha256": "ceabf371bf2c14cfc4eba593ec2b11275200fb2f51c2bc32dbcb0fb1ed4f5132",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -582,10 +582,10 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/zhuiju-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/zhuiju/zhuiju-arm64-v8a-v1.0.0.zip",
           "size": 370036,
           "sha256": "82b4c40fdbb41b35b2e03c987a76979c7efb00e54392dcabaf64cc936de4a789",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
@@ -593,10 +593,10 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/zhuiju-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/zhuiju/zhuiju-armeabi-v7a-v1.0.0.zip",
           "size": 370037,
           "sha256": "89dad698ac6ba9b206df92b4261648fa099467ad006059f3a5d2af96896d130b",
-          "publishedAt": "2026-12-26T15:53:35Z",
+          "publishedAt": "2026-12-26T16:46:43Z",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1
