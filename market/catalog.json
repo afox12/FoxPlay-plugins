@@ -210,7 +210,7 @@
         {
           "version": "1.0.0",
           "abi": "arm64-v8a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/node-arm64-v8a-v1.0.0.zip",
+          "url": "./packages/node/node-arm64-v8a-v1.0.0.zip",
           "size": 36903655,
           "sha256": "b3d4c3f17335210a6a4aa2f115827359a7b0bfe52ed5e8882b02913010c07251",
           "publishedAt": "2026-12-26T16:18:43Z",
@@ -221,7 +221,7 @@
         {
           "version": "1.0.0",
           "abi": "armeabi-v7a",
-          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/node-armeabi-v7a-v1.0.0.zip",
+          "url": "./packages/node/node-armeabi-v7a-v1.0.0.zip",
           "size": 35933153,
           "sha256": "329f3de329005064497b425918d9ad19a98c5567521e795b2942edd3a069c3c6",
           "publishedAt": "2026-12-26T16:18:43Z",
