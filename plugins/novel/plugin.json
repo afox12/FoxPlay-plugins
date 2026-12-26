@@ -1,0 +1,14 @@
+{
+  "pluginId": "novel",
+  "pluginVersion": "1.0.0",
+  "title": "小说",
+  "description": "多源聚合小说阅读器与后台听书：兼容开源阅读(Legado 3.0)书源、自定义JS书源、OPDS私有书库、TVBox书源及本地TXT/EPUB导入，支持六维无极排版与一键换源",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

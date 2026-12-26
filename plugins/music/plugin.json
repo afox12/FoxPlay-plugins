@@ -1,0 +1,14 @@
+{
+  "pluginId": "music",
+  "pluginVersion": "1.0.0",
+  "title": "音乐",
+  "description": "多源聚合音乐与后台听歌：支持网易云/QQ音乐官方账号登录、Navidrome私有云及自定义JS/JSON音源脚本换源",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

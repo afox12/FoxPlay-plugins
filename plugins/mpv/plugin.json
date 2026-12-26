@@ -1,0 +1,14 @@
+{
+  "pluginId": "mpv",
+  "pluginVersion": "1.0.0",
+  "title": "MPV 播放内核",
+  "description": "内置 libmpv + libplacebo (gpu-next) + libass 全能播放内核，支持杜比视界/HDR色调映射、硬解与 ASS 特效字幕。",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

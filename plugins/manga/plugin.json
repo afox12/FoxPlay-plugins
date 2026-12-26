@@ -1,0 +1,14 @@
+{
+  "pluginId": "manga",
+  "pluginVersion": "1.0.0",
+  "title": "漫画",
+  "description": "多源聚合高清漫画阅读器：遵循壳源分离，兼容阅读3.0(Legado)图源、自定义JS图源、Komga/Kavita/OPDS私有漫库及本地CBZ/ZIP/EPUB导入，支持条漫连读与日漫翻页",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

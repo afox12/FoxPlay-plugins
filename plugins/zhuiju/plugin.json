@@ -1,0 +1,14 @@
+{
+  "pluginId": "zhuiju",
+  "pluginVersion": "1.0.0",
+  "title": "追剧",
+  "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

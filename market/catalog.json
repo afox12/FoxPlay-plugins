@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "name": "FoxPlay 开源免签插件市场",
+  "description": "FoxPlay 全量开源扩展插件仓库（纯明文 .zip 免签名直装，支持市场订阅、直链下载与本地直接安装）。",
+  "updatedAt": "2026-12-26T15:53:35Z",
+  "mirrors": [
+    {
+      "name": "GH Proxy · com",
+      "prefix": "https://gh-proxy.com/"
+    },
+    {
+      "name": "GH Proxy · org",
+      "prefix": "https://gh-proxy.org/"
+    }
+  ],
+  "entries": [
+    {
+      "id": "demo",
+      "name": "计算器 Demo",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/demo-arm64-v8a-v1.0.0.zip",
+          "size": 55485,
+          "sha256": "9a8a916cf29c5c7521f5f4c5fe05328831afed655a804b12c5fe750f6eef43ed",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/demo-armeabi-v7a-v1.0.0.zip",
+          "size": 55486,
+          "sha256": "f2df12dfb7c4fe4ebf641be28bad3f168b360c2778a597175e657cdf005d1fad",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音刷视频",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "可插拔沉浸式上下滑刷视频扩展，严格遵循壳源分离，支持导入抖音等短视频源、多槽位双向预加载、热榜与搜索、评论楼中楼、作者主页、无水印保存与账号 Cookie 登录",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/douyin-arm64-v8a-v1.0.0.zip",
+          "size": 257223,
+          "sha256": "0a64c09b9e99af68ac5c7cb85f94ba5ae3714ed4840f2e5c3cb46c9b1107e4d8",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/douyin-armeabi-v7a-v1.0.0.zip",
+          "size": 257224,
+          "sha256": "2b0d7cfadaca98d28b2ed2283665d0e0aee9bbcb9b7641b481d47e8c43941367",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "emby",
+      "name": "Emby / Jellyfin",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "Emby 与 Jellyfin 私有媒体库客户端：支持多服务器切换、Quick Connect 登录、原画直连与转码播放、外挂字幕、继续观看及播放进度双向同步",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/emby-arm64-v8a-v1.0.0.zip",
+          "size": 243665,
+          "sha256": "13f90f49197a6e948377536d7c7716ce22f223e9e83979f2c5b4bc9b52bfe9f3",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/emby-armeabi-v7a-v1.0.0.zip",
+          "size": 243666,
+          "sha256": "1f9cf5e45a9271023125bfddd96d99b4fc49b1d8950c663bd64456a8796043dc",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "livecast",
+      "name": "聚合直播",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "多平台可插拔互动直播模块，支持 JS/JSON/M3U 直播源、多清晰度多线路切换、逐帧实时弹幕与悬浮小窗",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/livecast-arm64-v8a-v1.0.0.zip",
+          "size": 259438,
+          "sha256": "b877c3a009a277b783a46d490a0dc85f7a02fc7006d25182d52d8a5ea884c981",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/livecast-armeabi-v7a-v1.0.0.zip",
+          "size": 259439,
+          "sha256": "9c36126897fbc463e822f1f51bb88695acb2c4cf5f57068e0257e1a7483d73b0",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "manga",
+      "name": "漫画",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "多源聚合高清漫画阅读器：遵循壳源分离，兼容阅读3.0(Legado)图源、自定义JS图源、Komga/Kavita/OPDS私有漫库及本地CBZ/ZIP/EPUB导入，支持条漫连读与日漫翻页",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/manga-arm64-v8a-v1.0.0.zip",
+          "size": 318909,
+          "sha256": "d77fa2dd087f3f89f456498a1eaf57a9e4977b65011cdc5f0456337ec3563da4",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/manga-armeabi-v7a-v1.0.0.zip",
+          "size": 318909,
+          "sha256": "124c4743b80b37ee505acf8d1cdf65ecb5ba9c32f39dfe8962a693e65a5b3bbb",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "mpv",
+      "name": "MPV 播放内核",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "内置 libmpv + libplacebo (gpu-next) + libass 全能播放内核，支持杜比视界/HDR色调映射、硬解与 ASS 特效字幕。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/mpv-arm64-v8a-v1.0.0.zip",
+          "size": 12531985,
+          "sha256": "8b05920e7c1aa6c877d3e21eb2b4b1f812fc317c7af68456d87fbcaa6d716708",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/mpv-armeabi-v7a-v1.0.0.zip",
+          "size": 12054007,
+          "sha256": "b1dbdd27ea5ee35044429d5f1e35d15a875aca61e55cd004cb108aec0b2cf22d",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "音乐",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "多源聚合音乐与后台听歌：支持网易云/QQ音乐官方账号登录、Navidrome私有云及自定义JS/JSON音源脚本换源",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/music-arm64-v8a-v1.0.0.zip",
+          "size": 300406,
+          "sha256": "c727f7ef21c4bcf96600ecb38777505eb74fd7284a2162e42ba60b72a5a4f657",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/music-armeabi-v7a-v1.0.0.zip",
+          "size": 300407,
+          "sha256": "34e6f954f307e26859c117fbaf99ac616917e61d7099f4c248a11443ddf8611b",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "nodeprojects",
+      "name": "Node.js 项目管理器",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/nodeprojects-arm64-v8a-v1.0.0.zip",
+          "size": 189714,
+          "sha256": "8cdd1d298f904d657aafec7daeb6842d882f0970f26809d5766c38e54d5e5109",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/nodeprojects-armeabi-v7a-v1.0.0.zip",
+          "size": 189715,
+          "sha256": "3e65c832f2078539b5bc17ab62ad432ff376fe044be99a7f2206977cc53a47ef",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "name": "小说",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "多源聚合小说阅读器与后台听书：兼容开源阅读(Legado 3.0)书源、自定义JS书源、OPDS私有书库、TVBox书源及本地TXT/EPUB导入，支持六维无极排版与一键换源",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/novel-arm64-v8a-v1.0.0.zip",
+          "size": 426795,
+          "sha256": "d289028e4177f3d96a20dcc8bb83f80f982b972b4b3c48c8c04decc1612a4a24",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/novel-armeabi-v7a-v1.0.0.zip",
+          "size": 426796,
+          "sha256": "f7af19f61b43482acd04c34140d8b1c679801fe4551ff055b3b68f36b303af8e",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "ssh",
+      "name": "SSH 管理",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "管理多台 SSH 主机、使用交互终端、监控系统资源、浏览和传输文件、编辑代码及管理 Docker 容器。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ssh-arm64-v8a-v1.0.0.zip",
+          "size": 526203,
+          "sha256": "e1453dfe2fcbf9a5baf90bf1ed52b211944a3896b0b4aa1edd14486140feed52",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/ssh-armeabi-v7a-v1.0.0.zip",
+          "size": 526204,
+          "sha256": "a8248ad88c9abad53cf27c2ef075623328201774337929e0b897f22b830f710f",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "webpages",
+      "name": "网页",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "从底部导航浏览网页，支持媒体资源、搜索与播放。",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/webpages-arm64-v8a-v1.0.0.zip",
+          "size": 99693,
+          "sha256": "b7ebc47bce25713621d38c6a082b7a320d613778edb831e89be542cc1cfef04e",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/webpages-armeabi-v7a-v1.0.0.zip",
+          "size": 99694,
+          "sha256": "ceabf371bf2c14cfc4eba593ec2b11275200fb2f51c2bc32dbcb0fb1ed4f5132",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    },
+    {
+      "id": "zhuiju",
+      "name": "追剧",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/zhuiju-arm64-v8a-v1.0.0.zip",
+          "size": 370036,
+          "sha256": "82b4c40fdbb41b35b2e03c987a76979c7efb00e54392dcabaf64cc936de4a789",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        },
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "https://github.com/afox12/FoxPlay-plugins/releases/download/v1.0.0/zhuiju-armeabi-v7a-v1.0.0.zip",
+          "size": 370037,
+          "sha256": "89dad698ac6ba9b206df92b4261648fa099467ad006059f3a5d2af96896d130b",
+          "publishedAt": "2026-12-26T15:53:35Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1
+        }
+      ]
+    }
+  ]
+}

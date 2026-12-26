@@ -1,0 +1,14 @@
+{
+  "pluginId": "emby",
+  "pluginVersion": "1.0.0",
+  "title": "Emby / Jellyfin",
+  "description": "Emby 与 Jellyfin 私有媒体库客户端：支持多服务器切换、Quick Connect 登录、原画直连与转码播放、外挂字幕、继续观看及播放进度双向同步",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

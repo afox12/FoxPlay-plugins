@@ -1,0 +1,14 @@
+{
+  "pluginId": "livecast",
+  "pluginVersion": "1.0.0",
+  "title": "聚合直播",
+  "description": "多平台可插拔互动直播模块，支持 JS/JSON/M3U 直播源、多清晰度多线路切换、逐帧实时弹幕与悬浮小窗",
+  "requires": [
+    "ui"
+  ],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}

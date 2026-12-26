@@ -1,0 +1,12 @@
+{
+  "pluginId": "demo",
+  "pluginVersion": "1.0.0",
+  "title": "计算器 Demo",
+  "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
+  "requires": [],
+  "capabilities": [],
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ]
+}
